@@ -1,0 +1,31 @@
+---
+name: desarmador-de-enunciados
+description: Úsala cuando el usuario sube una tarea, trabajo, informe o exposición nueva (enunciado en foto, escaneo, PDF o correo, más rúbrica, plantillas y materia) y pide analizarla, desmenuzarla, planificarla o resolverla. La separa en ítems, la resuelve en el formato entregado, recalcula los resultados y la revisa contra la rúbrica.
+---
+
+# Desarmador de enunciados
+
+De un enunciado desordenado a un plan por ítems y una entrega que cumple la rúbrica punto por punto.
+
+## Pasos
+1. **Inventario.** Listar lo recibido (enunciado, rúbrica, plantillas como Excel de respuestas, MS Project o Word, materia, ejemplos) y lo que falta. Sin rúbrica o pauta, pedirla antes de resolver.
+2. **Transcripción.** Si el enunciado viene en imagen o escaneo, transcribirlo y mostrarlo para que el usuario confirme que está completo y bien leído. Los números de una foto se leen dos veces.
+3. **Desarme.** Separar el enunciado en ítems numerados con la tabla de `references/tabla-desarme.md`: qué pide, datos que usa, dónde va la respuesta en la plantilla, criterio de la rúbrica que lo evalúa y parte de la materia que aplica.
+4. **Plan.** Orden de trabajo y dependencias entre ítems. Si es grupal y el usuario lo pide, reparto por integrante.
+5. **Resolución.** Ítem por ítem, en el formato entregado: respetar celdas, nombres de hojas y estructura del archivo original. Supuestos declarados aparte; un dato que no está queda como pendiente, no se inventa.
+6. **Verificación.** Recalcular cada resultado numérico por un segundo camino y revisar unidades.
+7. **Cierre.** Chequeo de la rúbrica ítem por ítem con la ubicación de cada respuesta, más la lista de pendientes.
+
+## Variantes
+- **Exposición:** guion por fichas o láminas, con tiempo por bloque, la idea central de cada una y la transición a la siguiente. Total de tiempo igual al permitido menos un margen de 10 %.
+- **Imagen a planilla:** reproducir la estructura de la imagen en Excel tal cual (filas, columnas, encabezados y fórmulas cuando corresponda) antes de agregar nada.
+- **Mejorar una tarea ya hecha:** primero el chequeo de rúbrica sobre lo existente, después solo las mejoras que suben puntaje.
+
+## Estilo de redacción
+Como estudiante de ingeniería: tercera persona, frases directas, sin relleno ni adornos. Si el usuario tiene un estilo propio guardado, manda ese.
+
+## Errores frecuentes
+- Resolver antes de tener la rúbrica.
+- Cambiar el formato de la plantilla porque "queda más ordenado": el corrector busca las respuestas donde las pidió.
+- Mezclar supuestos con datos del enunciado.
+- Usar métodos que no están en la materia del curso cuando la pauta pide los del curso.

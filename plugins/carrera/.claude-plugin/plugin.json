@@ -1,0 +1,15 @@
+{
+  "name": "carrera",
+  "version": "1.0.0",
+  "description": "Desarrollo profesional: logros con respaldo para CV y LinkedIn, y correos claros para profesores, jefaturas y trámites.",
+  "author": {
+    "name": "Jonathan Lagos"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cv",
+    "linkedin",
+    "correos",
+    "practica-profesional"
+  ]
+}

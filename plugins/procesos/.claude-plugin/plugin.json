@@ -1,0 +1,16 @@
+{
+  "name": "procesos",
+  "version": "1.0.0",
+  "description": "Levantamiento y diagramación de procesos en draw.io: flujogramas de varias páginas con estándar visual, validación técnica y paso de transcripciones de reuniones al flujo.",
+  "author": {
+    "name": "Jonathan Lagos"
+  },
+  "license": "MIT",
+  "keywords": [
+    "drawio",
+    "flujograma",
+    "bpmn",
+    "procesos",
+    "levantamiento"
+  ]
+}

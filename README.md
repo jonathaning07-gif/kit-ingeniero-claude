@@ -1,0 +1,75 @@
+# Kit del ingeniero para Claude
+
+Trece skills en español para estudiantes y profesionales de ingeniería que trabajan con Claude. Salen de meses de trabajo real: una tesis, una práctica profesional en levantamiento de procesos y muchos ramos de Ingeniería Civil Industrial.
+
+Todas comparten tres principios:
+
+- **No inventar.** Lo que no tiene fuente queda como POR CONFIRMAR.
+- **Verificar.** Las cifras se recalculan y los cierres traen datos que se pueden comprobar.
+- **El usuario decide.** Nada se aplica sin su visto bueno.
+
+## Qué trae
+
+### Método de trabajo (`metodo-de-trabajo`)
+| Skill | Para qué sirve |
+|---|---|
+| `fases-con-puerta` | Llevar un estudio o entregable largo por fases, con permiso entre fases, fuentes verificadas por hash y registros de decisiones, brechas y números. |
+| `contraste-de-fuentes` | Revisar material de segunda mano (otra IA, un compañero, un informe antiguo) antes de usarlo: etiquetas de origen, recálculo de cifras y contradicciones. |
+| `traspaso-de-sesion` | Respaldos verificados, documentos de traspaso cuando la sesión se queda sin contexto, sesiones en paralelo y modo ahorro. |
+| `prompt-maestro-code` | Diseñar en el chat un `PROMPT_CODE_*.md` para que Claude Code lo ejecute por fases, y revisar cada cierre que devuelve. |
+
+### Académico (`academico`)
+| Skill | Para qué sirve |
+|---|---|
+| `el-asesor-del-asesor` | Cuestionar la retroalimentación del profesor contra la pauta, decidir qué aplica y no repetir errores ya corregidos. |
+| `desarmador-de-enunciados` | Pasar de un enunciado (foto, PDF, correo) a un plan por ítems, resolverlo en el formato pedido y revisarlo contra la rúbrica. |
+| `reescritura-con-voz` | Reescribir la tesis párrafo a párrafo con cirugía mínima, un guardián de cifras y citas, y un perfil de la voz del autor. Incluye `guardian.py`. |
+| `comision-en-casa` | Preparar la defensa o un examen: estudio por capítulo, simulación de comisión y hoja de repaso. |
+| `cuanto-me-falta` | Calcular la nota necesaria con las ponderaciones del programa, en escala 1–7 o 0–100. Incluye `nota_necesaria.py`. |
+
+### Procesos (`procesos`)
+| Skill | Para qué sirve |
+|---|---|
+| `cartografo-de-procesos` | Crear y estandarizar flujogramas draw.io de muchas páginas sin resumir ni desordenar, con modos A/B/C, estándar visual y validación. Incluye `validar_drawio.py`. |
+| `del-audio-al-drawio` | Llevar transcripciones de reuniones y entrevistas al flujo: qué ya estaba, qué aportó el entrevistado y qué propone el autor. |
+
+### Carrera (`carrera`)
+| Skill | Para qué sirve |
+|---|---|
+| `cosecha-de-logros` | Convertir lo que hiciste en una práctica o proyecto en líneas de CV y LinkedIn con respaldo, sin métricas inventadas. |
+| `correo-al-grano` | Correos, WhatsApp y cartas para profesores, jefaturas y trámites, sin agregar de más. |
+
+## Instalación
+
+### En Claude Code
+```
+/plugin marketplace add <usuario>/kit-ingeniero-claude
+/plugin install academico@kit-ingeniero
+```
+Cambia `academico` por el grupo que quieras: `metodo-de-trabajo`, `academico`, `procesos` o `carrera`.
+
+### En Claude (web, escritorio o móvil)
+1. Descarga el `.zip` de la skill desde la carpeta [`descargas/`](descargas/).
+2. En Claude, ve a **Customize → Skills** y sube el zip.
+3. Actívala. Claude la usa sola cuando la tarea calza con su descripción.
+
+Si tu plan es Team o Enterprise, puedes compartirla con tu equipo desde el mismo menú.
+
+## Estructura
+```
+.claude-plugin/marketplace.json     catálogo del marketplace
+plugins/<grupo>/.claude-plugin/     manifiesto de cada grupo
+plugins/<grupo>/skills/<skill>/     SKILL.md, references/ y scripts/
+descargas/                          un zip por skill, para subir a Claude
+```
+
+Cada skill sigue el formato abierto de Agent Skills: `SKILL.md` con nombre y descripción, instrucciones de menos de 500 líneas, y el detalle en `references/` y `scripts/`, que se cargan solo cuando hacen falta.
+
+## Requisitos de los scripts
+Python 3.8 o posterior, sin librerías externas.
+
+## Contribuir
+Si una skill no se activa cuando debería, o hace algo que no corresponde, abre un *issue* con el mensaje que usaste y lo que esperabas. Las mejoras se aceptan por *pull request*.
+
+## Licencia
+MIT. Ver [LICENSE](LICENSE).

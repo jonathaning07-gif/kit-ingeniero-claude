@@ -1,0 +1,16 @@
+{
+  "name": "metodo-de-trabajo",
+  "version": "1.0.0",
+  "description": "Método de trabajo por fases para proyectos largos con IA: fases con permiso, contraste de fuentes, traspaso entre sesiones y prompts maestros para Claude Code.",
+  "author": {
+    "name": "Jonathan Lagos"
+  },
+  "license": "MIT",
+  "keywords": [
+    "fases",
+    "verificacion",
+    "trazabilidad",
+    "claude-code",
+    "metodo"
+  ]
+}
