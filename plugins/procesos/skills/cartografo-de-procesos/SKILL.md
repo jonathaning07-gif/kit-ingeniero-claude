@@ -52,3 +52,15 @@ Qué se hizo / archivos / verificación / decisiones que debe validar el usuario
 - Cambiar el ID de una página al renombrarla: rompe los enlaces de otras páginas.
 - Cruzar todo el diagrama con flechas hacia una entidad en una esquina. Mejor repetir la entidad al lado de cada casilla.
 - Mover una casilla para arreglar una flecha, cuando bastaba con mover la flecha.
+
+## Aprendizaje
+Al empezar, leer `APRENDIZAJES.md` en la raíz del proyecto, si existe, y aplicar las reglas de esta skill que tenga. Cada vez que el usuario corrija algo que hizo esta skill, agregar una fila:
+
+```
+| AAAA-MM-DD | cartografo-de-procesos | proyecto o general | corrección del usuario, en sus palabras | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.

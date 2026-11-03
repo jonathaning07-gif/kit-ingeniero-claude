@@ -40,3 +40,15 @@ Recorrer la rúbrica ítem por ítem y anotar la página donde se cumple cada un
 
 ## Cierre
 Qué se hizo / archivos / verificación / decisiones que debe tomar el usuario / pendientes / siguiente paso.
+
+## Aprendizaje
+Al empezar, leer `APRENDIZAJES.md` en la raíz del proyecto, si existe, y aplicar las reglas de esta skill que tenga. Cada vez que el usuario corrija algo que hizo esta skill, agregar una fila:
+
+```
+| AAAA-MM-DD | el-asesor-del-asesor | proyecto o general | corrección del usuario, en sus palabras | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.

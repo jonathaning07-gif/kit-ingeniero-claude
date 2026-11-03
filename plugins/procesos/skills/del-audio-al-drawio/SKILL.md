@@ -38,3 +38,15 @@ Paso previo a dibujar: ordenar lo que se dijo en una reunión para saber exactam
 - Convertir una opinión de un entrevistado en un paso oficial del proceso.
 - Perder el minuto o la cita que respalda un cambio: después nadie sabe de dónde salió.
 - Dibujar directo sobre la capa base.
+
+## Aprendizaje
+Al empezar, leer `APRENDIZAJES.md` en la raíz del proyecto, si existe, y aplicar las reglas de esta skill que tenga. Cada vez que el usuario corrija algo que hizo esta skill, agregar una fila:
+
+```
+| AAAA-MM-DD | del-audio-al-drawio | proyecto o general | corrección del usuario, en sus palabras | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.

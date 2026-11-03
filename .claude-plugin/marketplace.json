@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Skills en español para estudiantes y profesionales de ingeniería: método de trabajo con IA, universidad, procesos y carrera.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "metodo-de-trabajo",
       "source": "./plugins/metodo-de-trabajo",
-      "description": "Método de trabajo por fases para proyectos largos con IA: fases con permiso, contraste de fuentes, traspaso entre sesiones y prompts maestros para Claude Code.",
-      "version": "1.0.0",
+      "description": "Método de trabajo por fases para proyectos largos con IA: fases con permiso, contraste de fuentes, traspaso entre sesiones prompts maestros para Claude Code y un afinador que mejora las demás skills con lo que aprenden.",
+      "version": "1.1.0",
       "category": "productividad",
       "keywords": [
         "fases",
@@ -26,7 +26,7 @@
       "name": "academico",
       "source": "./plugins/academico",
       "description": "Herramientas para estudiantes universitarios: cuestionar la retroalimentación del profesor, desarmar enunciados, reescribir la tesis con voz propia, preparar la defensa y calcular la nota necesaria.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "productividad",
       "keywords": [
         "universidad",
@@ -40,7 +40,7 @@
       "name": "procesos",
       "source": "./plugins/procesos",
       "description": "Levantamiento y diagramación de procesos en draw.io: flujogramas de varias páginas con estándar visual, validación técnica y paso de transcripciones de reuniones al flujo.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "productividad",
       "keywords": [
         "drawio",

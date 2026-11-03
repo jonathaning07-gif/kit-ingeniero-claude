@@ -45,3 +45,15 @@ Al regenerar un entregable (pptx, docx, pdf): regenerar, correr el verificador, 
 
 ## Ejemplo de respuesta del usuario que esta skill espera
 > Verifiqué tu cierre de la Fase 2 por separado: SHA256 de la v02, 12.480 filas y la suma de control coinciden. Decisiones: 1. Se excluyen los registros sin fecha. 2. La jornada se toma de 8,4 horas. Fase 3 autorizada.
+
+## Aprendizaje
+Al empezar, leer `APRENDIZAJES.md` en la raíz del proyecto, si existe, y aplicar las reglas de esta skill que tenga. Cada vez que el usuario corrija algo que hizo esta skill, agregar una fila:
+
+```
+| AAAA-MM-DD | fases-con-puerta | proyecto o general | corrección del usuario, en sus palabras | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.

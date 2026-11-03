@@ -36,3 +36,15 @@ Si la materia viene en PDF y las preguntas llegarán en imágenes o en el moment
 ## Reglas
 - No inventar respuestas "que suenen bien". Si el documento no lo responde, se dice y se propone cómo contestarlo con honestidad ("es una extensión futura", "está fuera del alcance").
 - Respuestas en el lenguaje del usuario, no en jerga que no podría defender.
+
+## Aprendizaje
+Al empezar, leer `APRENDIZAJES.md` en la raíz del proyecto, si existe, y aplicar las reglas de esta skill que tenga. Cada vez que el usuario corrija algo que hizo esta skill, agregar una fila:
+
+```
+| AAAA-MM-DD | comision-en-casa | proyecto o general | corrección del usuario, en sus palabras | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.

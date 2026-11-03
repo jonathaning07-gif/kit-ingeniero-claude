@@ -42,3 +42,15 @@ Compilar y revisar el resultado. Reporte corto: aplicado, guardián, compilació
 - Cambiar un número al reescribir una oración ("1.344" que pasa a "más de 1.300").
 - Marcar como [dictada] una regla que en realidad propuso la IA.
 - Usar guiones largos de inciso cuando el autor no los usa.
+
+## Aprendizaje
+Al empezar, leer `APRENDIZAJES.md` en la raíz del proyecto, si existe, y aplicar las reglas de esta skill que tenga. Cada vez que el usuario corrija algo que hizo esta skill, agregar una fila:
+
+```
+| AAAA-MM-DD | reescritura-con-voz | proyecto o general | corrección del usuario, en sus palabras | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.

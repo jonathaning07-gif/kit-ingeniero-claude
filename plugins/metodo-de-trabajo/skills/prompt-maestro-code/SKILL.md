@@ -46,3 +46,15 @@ El prompt de reanudación pide leer en orden el prompt maestro y los registros, 
 - Prompt maestro sin criterio de cierre por fase: el agente no sabe cuándo parar.
 - Reglas repartidas en varios mensajes en vez de estar en el archivo: se pierden al cambiar de sesión.
 - Aprobar un cierre sin recalcular nada.
+
+## Aprendizaje
+Al empezar, leer `APRENDIZAJES.md` en la raíz del proyecto, si existe, y aplicar las reglas de esta skill que tenga. Cada vez que el usuario corrija algo que hizo esta skill, agregar una fila:
+
+```
+| AAAA-MM-DD | prompt-maestro-code | proyecto o general | corrección del usuario, en sus palabras | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.
