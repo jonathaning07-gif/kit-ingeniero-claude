@@ -1,7 +1,7 @@
 {
   "name": "metodo-de-trabajo",
-  "version": "1.1.0",
-  "description": "Método de trabajo por fases para proyectos largos con IA: fases con permiso, contraste de fuentes, traspaso entre sesiones prompts maestros para Claude Code y un afinador que mejora las demás skills con lo que aprenden.",
+  "version": "1.2.0",
+  "description": "Método de trabajo por fases para proyectos largos con IA: fases con permiso, contraste de fuentes, traspaso entre sesiones prompts maestros para Claude Code un afinador que mejora las demás skills con lo que aprenden y un afinador ejecutivo que las coordina en cadena y las mantiene de forma programada.",
   "author": {
     "name": "Jonathan Lagos"
   },

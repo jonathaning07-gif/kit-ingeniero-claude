@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Skills en español para estudiantes y profesionales de ingeniería: método de trabajo con IA, universidad, procesos y carrera.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "metodo-de-trabajo",
       "source": "./plugins/metodo-de-trabajo",
-      "description": "Método de trabajo por fases para proyectos largos con IA: fases con permiso, contraste de fuentes, traspaso entre sesiones prompts maestros para Claude Code y un afinador que mejora las demás skills con lo que aprenden.",
-      "version": "1.1.0",
+      "description": "Método de trabajo por fases para proyectos largos con IA: fases con permiso, contraste de fuentes, traspaso entre sesiones prompts maestros para Claude Code un afinador que mejora las demás skills con lo que aprenden y un afinador ejecutivo que las coordina en cadena y las mantiene de forma programada.",
+      "version": "1.2.0",
       "category": "productividad",
       "keywords": [
         "fases",

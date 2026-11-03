@@ -1,6 +1,6 @@
 # Kit del ingeniero para Claude
 
-Catorce skills en español para estudiantes y profesionales de ingeniería que trabajan con Claude. Salen de meses de trabajo real: una tesis, una práctica profesional en levantamiento de procesos y muchos ramos de Ingeniería Civil Industrial.
+Quince skills en español para estudiantes y profesionales de ingeniería que trabajan con Claude. Salen de meses de trabajo real: una tesis, una práctica profesional en levantamiento de procesos y muchos ramos de Ingeniería Civil Industrial.
 
 Todas comparten tres principios:
 
@@ -18,6 +18,7 @@ Todas comparten tres principios:
 | `traspaso-de-sesion` | Respaldos verificados, documentos de traspaso cuando la sesión se queda sin contexto, sesiones en paralelo y modo ahorro. |
 | `prompt-maestro-code` | Diseñar en el chat un `PROMPT_CODE_*.md` para que Claude Code lo ejecute por fases, y revisar cada cierre que devuelve. |
 | `el-afinador` | Administrar las demás skills: junta lo que aprendieron en cada proyecto, detecta correcciones repetidas y propone cambios con evidencia. Incluye `recolectar_aprendizajes.py` y `revisar_skills.py`. |
+| `afinador-ejecutivo` | Coordinar varias skills en cadena para un encargo completo (por ejemplo, reunión → flujo → validación) con un tablero, y hacer el mantenimiento programado: deja los cambios propuestos como pull request para aprobar. |
 
 ### Académico (`academico`)
 | Skill | Para qué sirve |
@@ -42,6 +43,8 @@ Todas comparten tres principios:
 
 ## Cómo aprenden
 Una skill no se modifica sola. En este kit, las skills complejas anotan en `APRENDIZAJES.md` (en la raíz de cada proyecto) cada corrección que les hace el usuario, marcada como **proyecto** o **general**, y la leen al empezar la sesión siguiente. Cada cierto tiempo, `el-afinador` junta esas bitácoras, detecta lo que se repite en varios proyectos y propone cambios concretos a cada `SKILL.md`. Solo se aplica lo que el usuario aprueba, y cada cambio sube la versión del plugin.
+
+`afinador-ejecutivo` puede hacer esa revisión como tarea programada: junta las bitácoras, revisa la salud técnica y deja las propuestas en un pull request. Nunca lo fusiona: eso lo decide el usuario.
 
 ```
 | 2026-10-20 | cartografo-de-procesos | general | las cajas se montaron al agrandarlas | Escalar posiciones antes de agrandar casillas | pendiente |
