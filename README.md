@@ -54,7 +54,7 @@ Una skill no se modifica sola. En este kit, las skills complejas anotan en `APRE
 
 ### En Claude Code
 ```
-/plugin marketplace add <usuario>/kit-ingeniero-claude
+/plugin marketplace add jonathaning07-gif/kit-ingeniero-claude
 /plugin install academico@kit-ingeniero
 ```
 Cambia `academico` por el grupo que quieras: `metodo-de-trabajo`, `academico`, `procesos` o `carrera`.
