@@ -48,3 +48,25 @@ No escribir en documentos ni en memoria hasta que el usuario dé el visto bueno.
 ## Ejemplo
 Material: "136 retornos mensuales entre nov-2011 y ene-2024".
 [CHEQUEO] De nov-2011 a ene-2024 hay 147 meses, es decir 147 precios y 146 retornos, no 136. El período o la cantidad está mal → contradicción abierta, preguntar cuál es el período real.
+
+## Aprendizaje
+Cada uso de esta skill deja al menos una fila en `APRENDIZAJES.md`, en la raíz del proyecto.
+
+1. **Al empezar:** leer `APRENDIZAJES.md` si existe y aplicar las reglas de esta skill que tenga.
+2. **Durante el trabajo:** anotar en el momento, sin esperar al cierre:
+   - `[corrección]` el usuario cambió o rechazó algo que hizo la skill.
+   - `[fricción]` faltó un dato, hubo que repetir un paso o la skill no cubría el caso.
+   - `[acierto]` el usuario aprobó sin cambios algo que la skill decidió sin tener una regla para eso.
+3. **Al cerrar:** si no se anotó nada, dejar una fila `[uso] sin correcciones` con regla `—`. Así el afinador sabe qué skills se usan y cuáles funcionan bien.
+
+```
+| AAAA-MM-DD | contraste-de-fuentes | proyecto o general | [tipo] lo que pasó, en palabras del usuario si las hay | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+- Si el archivo no existe, crearlo con el encabezado `| fecha | skill | tipo | lo que pasó | regla | estado |`.
+- Si no hay carpeta de proyecto donde escribir, mostrar las filas al final para que el usuario las guarde.
+- No inventar aprendizajes: cada fila sale de algo que pasó en esta sesión.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.
