@@ -23,6 +23,12 @@ Todas comparten tres principios:
 | `el-afinador` | Administrar las demás skills: junta lo que aprendieron en cada proyecto, detecta correcciones repetidas y propone cambios con evidencia. Incluye `recolectar_aprendizajes.py` y `revisar_skills.py`. |
 | `afinador-ejecutivo` | Coordinar varias skills en cadena para un encargo completo (por ejemplo, reunión → flujo → validación) con un tablero, y hacer el mantenimiento programado: deja los cambios propuestos como pull request para aprobar. |
 
+Además trae dos agentes:
+| Agente | Para qué sirve |
+|---|---|
+| `agente-de-entrega` | Dejar lista una entrega completa: coordina diagnóstico, regeneración, anexo, revisión final y láminas, y lista lo que falta frente a la pauta. |
+| `buscador-de-vacios` | Revisar skills contra fuentes externas y proponer qué les falta, con la URL de cada fuente. |
+
 ### Académico (`academico`)
 | Skill | Para qué sirve |
 |---|---|

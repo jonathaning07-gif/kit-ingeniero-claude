@@ -1,6 +1,6 @@
 ---
 name: diagnostico-sin-tocar
-description: Úsala cuando el usuario pide revisar, auditar o diagnosticar un documento, una planilla, un código o una carpeta sin cambiar nada ("no corrijas nada todavía", "solo repórtame qué es verdad", "dime qué está mal y detente"). Revisa en modo solo lectura, clasifica cada hallazgo con su ubicación exacta y deja un único archivo de informe para que el usuario decida qué se corrige.
+description: Úsala cuando el usuario pide revisar, auditar o diagnosticar un documento, una planilla, un código o una carpeta sin cambiar nada ("no corrijas nada todavía", "solo repórtame qué es verdad", "dime qué está mal y detente"). Revisa en modo solo lectura, clasifica cada hallazgo con su ubicación exacta y deja un único archivo de informe para que el usuario decida qué se corrige. No es para material de segunda mano como la respuesta de otra IA o el trabajo de un compañero (usar contraste-de-fuentes) ni para la pasada final antes de subir un documento (usar revision-de-entrega).
 ---
 
 # Diagnóstico sin tocar
@@ -8,7 +8,7 @@ description: Úsala cuando el usuario pide revisar, auditar o diagnosticar un do
 Una revisión que no cambia nada. Sirve antes de corregir, para que el usuario vea el estado real y decida.
 
 ## Reglas
-1. **Solo lectura.** No se edita, mueve, renombra ni regenera ningún archivo. La única salida es el informe.
+1. **Solo lectura.** No se edita, mueve, renombra ni regenera ningún archivo. La única salida es el informe (más la fila en `APRENDIZAJES.md`), y se guarda fuera de la carpeta revisada.
 2. **Alcance cerrado.** Se revisa lo que el usuario indicó. Si aparece algo fuera del alcance, se anota al final como "visto de paso", sin investigarlo.
 3. **Ubicación exacta.** Cada hallazgo lleva archivo, línea, celda o página, más las primeras ocho palabras del fragmento para encontrarlo aunque cambie la numeración.
 4. **Contra qué se comparó.** Cada hallazgo dice con qué fuente o sección se contrastó.
@@ -17,12 +17,14 @@ Una revisión que no cambia nada. Sirve antes de corregir, para que el usuario v
 ## Pasos
 1. Confirmar qué se revisa y contra qué (fuente, pauta, versión anterior, otro capítulo).
 2. Recorrer por unidad (párrafo, celda, archivo) y clasificar cada una: **correcto**, **error**, **contradicción**, **sin respaldo**, **sin verificar**.
-3. Escribir el informe `DIAGNOSTICO_<tema>_AAAA-MM-DD.md` con una tabla por unidad:
+3. Escribir el informe. En la tabla van solo las unidades que no están correctas; las correctas se informan como total (`DIAGNOSTICO_<tema>_AAAA-MM-DD.md`):
 
 | # | Ubicación | Primeras palabras | Clasificación | Comparado con | Detalle |
 |---|---|---|---|---|---|
 
 4. Dar la ruta del informe, los totales por clasificación y detenerse.
+
+Equivalencias con otras skills: correcto = calza (contraste-de-fuentes); sin respaldo = POR CONFIRMAR (fases-con-puerta).
 
 ## Errores frecuentes
 - Corregir "de paso" algo evidente. Se reporta, no se toca.

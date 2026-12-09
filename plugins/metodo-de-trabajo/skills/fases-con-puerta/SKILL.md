@@ -21,7 +21,7 @@ Método para trabajos largos donde el usuario quiere controlar cada avance y ver
 6. **Anonimización.** Personas por rol; clientes o terceros codificados (por ejemplo CLI-001). Los mapas de códigos quedan solo en local y fuera del control de versiones. Los nombres reales no se escriben en archivos de trabajo: si el usuario necesita verlos, se muestran en pantalla sin guardarlos. Si pide una versión interna con nombres, es un archivo aparte, fuera del repositorio. Las respuestas de cuestionarios se reportan solo agregadas; con una muestra chica, revisar si alguien se puede reidentificar.
 7. **Decisiones primero en el registro.** Cada decisión del usuario se anota en `DECISIONES.md` con fecha y código antes de aplicarse.
 8. **Ambigüedad.** Si algo del enunciado, pauta o rúbrica es ambiguo, preguntar. No resolverlo por cuenta propia.
-9. **Git solo con pedido.** Sin `git add`, commit ni push salvo que el usuario lo pida. Antes de un commit: revisar `.gitignore`, mostrar la lista de lo que entra y buscar nombres, mapas de códigos, montos, datos bancarios y archivos de más de 50 MB. Si algo sensible ya entró, avisar y proponer cómo sacarlo del historial.
+9. **Git solo con pedido.** Sin `git add`, commit ni push salvo que el usuario lo pida. Antes de un commit: revisar `.gitignore`, mostrar la lista de lo que entra y buscar nombres, mapas de códigos, montos, datos bancarios y archivos de más de 50 MB (git advierte sobre ese tamaño y GitHub rechaza más de 100 MB). Si algo sensible ya entró, avisar y proponer cómo sacarlo del historial.
 10. **Instalar con permiso.** Si falta una librería o herramienta, decir cuál y esperar el visto bueno antes de instalarla.
 
 ## Cierre de fase
@@ -39,7 +39,7 @@ Formato fijo y corto:
 Cuando el usuario responda con sus propios valores de verificación, contrastarlos con los propios antes de seguir y decir si coinciden.
 
 ## Entregables regenerables
-Al regenerar un entregable (pptx, docx, pdf): regenerar, correr el verificador, reemplazar el archivo en la carpeta indicada (pedir que lo cierre si está abierto) y dar un reporte corto. La estructura de informe que suele pedirse (resumen de una página, tabla con gráfico y explicación, anexos, sensibilidad, cierre de estudio) está en `references/patron-informe.md`.
+Al regenerar un entregable (pptx, docx, pdf): regenerar en una copia, correr el verificador y comparar con la versión anterior (con `regenerar-y-comparar` si está disponible); solo entonces reemplazar el archivo en la carpeta indicada (pedir que lo cierre si está abierto) y dar un reporte corto. La estructura de informe que suele pedirse (resumen de una página, tabla con gráfico y explicación, anexos, sensibilidad, cierre de estudio) está en `references/patron-informe.md`.
 
 ## Errores frecuentes
 - Empezar la fase siguiente "para adelantar". No se hace sin autorización.

@@ -8,7 +8,7 @@ description: Úsala cuando el usuario pide un respaldo del proyecto, avisa que l
 Continuidad entre sesiones de trabajo sin perder estado ni pisar el trabajo de otra sesión.
 
 ## Respaldo
-1. Un único `.zip` con la fecha en el nombre (`respaldo_<proyecto>_AAAA-MM-DD.zip`), en la raíz del proyecto. Si hay más de uno en el día, agregar la hora (`_HHMM`). El material pesado va en un zip aparte.
+1. Un único `.zip` con la fecha en el nombre (`respaldo_<proyecto>_AAAA-MM-DD.zip`), en la raíz del proyecto. Si hay más de uno en el día, agregar la hora (`_HHMM`). El material pesado va en un zip aparte. Los respaldos anteriores no entran al zip nuevo y `respaldo_*.zip` va en `.gitignore`.
 2. Solo copiar: no mover ni borrar nada del proyecto.
 3. Incluir un `MANIFIESTO.txt` con la lista de archivos, su tamaño y su SHA256.
 4. Verificar que el zip abre, que su contenido coincide con el manifiesto y que el proyecto funciona desde la copia: compilar o ejecutar desde lo extraído, sin el proyecto original, y contar páginas o salidas sin cifras fijas en el código.

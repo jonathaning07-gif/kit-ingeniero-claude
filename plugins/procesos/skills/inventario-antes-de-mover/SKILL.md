@@ -9,10 +9,10 @@ Ordenar sin perder nada: nada se mueve sin inventario ni se borra sin verificaci
 
 ## Pasos
 1. **Inventario.** Una tabla con cada elemento: ruta o título, tipo, fecha, tamaño, clasificación propuesta, destino, motivo y **base de la decisión** (si se leyó el contenido o solo el nombre). Para muchos elementos, por lotes.
-2. **Duplicados.** Por nombre y por contenido (hash). Un duplicado se marca, no se borra.
-3. **Plan.** Estructura de carpetas de destino y lista de movimientos. El usuario lo revisa y autoriza, por lote si es largo.
-4. **Mover.** Solo lo autorizado. Copiar o mover sin renombrar salvo que el plan lo diga, y dejar un registro de cada movimiento (origen, destino, hash).
-5. **Verificar.** Contar y comparar hashes entre origen y destino.
+2. **Duplicados.** Por nombre y por contenido (hash). Un duplicado se marca, no se borra. Antes de calcular hashes, detectar los archivos de nube que están solo en línea (calcularlos los descarga y ocupa disco) y preguntar.
+3. **Plan.** Estructura de carpetas de destino y lista de movimientos. Marcar los destinos con rutas de más de 250 caracteres (en Windows y Office el límite es 260; en OneDrive, 400) y acortarlos antes. El usuario lo revisa y autoriza, por lote si es largo.
+4. **Copiar.** Solo lo autorizado, sin renombrar salvo que el plan lo diga, conservando las fechas de archivos y carpetas (en Windows, con robocopy: primero `/L` para solo listar y después `/COPY:DAT /DCOPY:DAT`). Registrar cada movimiento (origen, destino, hash).
+5. **Verificar.** Contar y comparar hashes entre origen y destino, y revisar las fechas en una muestra. Recién entonces el original pasa a `_to_delete/`.
 6. **Cierre.** Lo movido, lo pendiente y una carpeta `_to_delete/` con lo que el usuario puede borrar después de revisar.
 
 ## Reglas

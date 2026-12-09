@@ -32,7 +32,7 @@ python scripts/guardian.py base/capitulo.tex capitulos/capitulo.tex
 Compara tres conjuntos: cifras, citas (apellido + año, incluidas "s.f.") y referencias cruzadas (`\ref`, `\cite`, `\label`). Toda diferencia se muestra y solo se aprueba con un motivo escrito por el usuario. Las diferencias aprobadas se anotan para no volver a reportarlas.
 
 ## Pasada por el perfil
-Cuando el usuario pide pasar un texto suyo por el perfil: aplicar solo las reglas [dictada] (las [aceptada] solo señalan) y mostrar los cambios sin aplicarlos, en una tabla numerada (dónde, antes, después, regla). El usuario responde por número qué se queda, qué se revierte y qué se ajusta. Lo que revierte o ajusta entra al perfil como [dictada].
+Cuando el usuario pide pasar un texto suyo por el perfil: aplicar solo las reglas [dictada] (las [aceptada] solo señalan) y mostrar los cambios sin aplicarlos, en una tabla numerada (dónde, antes, después, regla). El usuario responde por número qué se queda, qué se revierte y qué se ajusta. Lo que revierte o ajusta entra al perfil como caso [dictada]; pasa a regla con el segundo caso.
 
 ## Perfil de voz
 Cada cambio dictado deja una regla con el antes y el después. Cada regla lleva su origen:

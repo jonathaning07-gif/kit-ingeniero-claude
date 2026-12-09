@@ -30,11 +30,12 @@ Pensado para correr como tarea programada (por ejemplo, mensual) o cuando el usu
 1. **Recolectar** las bitácoras `APRENDIZAJES.md` de las carpetas autorizadas (script `recolectar_aprendizajes.py` de la skill `el-afinador`).
 2. **Revisar la salud técnica** de las skills (script `revisar_skills.py` de `el-afinador`).
 3. **Preparar propuestas** con los criterios de `el-afinador`: solo candidatas fuertes, cada una con su evidencia y su versión.
-4. **Dejarlas listas para aprobar:**
+4. **Vacíos de conocimiento:** para las skills nuevas o muy cambiadas desde la ronda anterior, pedir al agente `buscador-de-vacios` (o a un subagente con sus mismas reglas) una revisión independiente contra fuentes externas. Sus hallazgos entran como propuestas con la URL como evidencia; no hace falta que se repitan en las bitácoras, pero sí que la fuente se haya abierto.
+5. **Dejarlas listas para aprobar:**
    - Si hay repositorio con acceso: rama nueva `afinador/AAAA-MM`, un commit por skill, versión subida, entrada en `CHANGELOG.md` y un pull request con la evidencia. **Nunca fusionar el pull request.**
    - Si no hay repositorio: escribir `INFORME_AFINADOR_AAAA-MM.md` con las propuestas en forma de diff.
    - Skills de la cuenta del usuario: solo listar la propuesta; se aplican cuando él la acepta.
-5. **Avisar** con un resumen de cinco líneas: skills revisadas, propuestas, errores técnicos, enlace al pull request o al informe.
+6. **Avisar** con un resumen de cinco líneas: skills revisadas, propuestas, errores técnicos, enlace al pull request o al informe.
 
 ### Límites del modo admin
 - Nada se publica, fusiona ni borra sin aprobación.

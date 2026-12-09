@@ -10,16 +10,16 @@ Un paquete que funciona en otro computador sin que el autor esté presente.
 ## Requisitos del paquete
 1. **Rutas relativas** a la raíz del paquete. Ninguna ruta del computador del autor.
 2. **Dependencias fijadas:** archivo de versiones (por ejemplo `requirements.txt` o `renv.lock`) con comandos de instalación probados, y el archivo de proyecto del entorno si se usa uno.
-3. **Datos incluidos:** los crudos originales tal como se descargaron y los intermedios necesarios para correr cualquier paso por separado, en cualquier orden.
+3. **Datos incluidos:** los crudos originales tal como se descargaron y los intermedios necesarios para correr cualquier paso por separado, en cualquier orden. Cada base con su cita, su licencia y la constancia de que se puede redistribuir; si no se puede, instrucciones para obtenerla. Si los crudos tienen datos personales o confidenciales: paquete con todo el código, datos anonimizados o simulados y la lista de resultados que no se pueden reproducir sin los originales.
 4. **Un comando único** que corre todo, y mensajes claros cuando falta un insumo ("falta datos/crudos/x.csv: ver LEEME, paso 2").
-5. **LEEME paso a paso:** requisitos, instalación, orden de ejecución, tabla de scripts con su entrada y su salida, y tiempo aproximado.
-6. **Limpio:** sin notas internas en el código, las figuras ni los nombres de archivo; sin datos personales; dentro del límite de tamaño que fije la entrega.
+5. **LEEME paso a paso:** requisitos (versión del lenguaje y del sistema operativo, memoria, disco y tiempo aproximado), instalación, orden de ejecución, semillas, tabla de scripts con su entrada y su salida, y tabla de cada tabla o figura del documento con el script que la produce.
+6. **Limpio:** sin notas internas en el código, las figuras ni los nombres de archivo; sin datos personales; con un archivo de licencia para el código y los datos propios; dentro del límite de tamaño que fije la entrega.
 
 ## Pasos
 1. Inventario de scripts, datos y salidas, con qué produce qué.
 2. Corregir rutas y dependencias en una copia, sin tocar el proyecto de trabajo.
 3. Escribir el LEEME.
-4. **Prueba en limpio:** copiar el paquete a una carpeta nueva, instalar desde cero según el LEEME y correr el comando único. Comparar las salidas con las del documento entregado (ver `regenerar-y-comparar` si está disponible).
+4. **Prueba en limpio:** copiar el paquete a un entorno virtual o contenedor nuevo, o a otro computador (una carpeta nueva en el mismo equipo hereda los paquetes ya instalados), instalar desde cero según el LEEME y correr el comando único. Comparar las salidas con las del documento entregado (ver `regenerar-y-comparar` si está disponible).
 5. Si el usuario hace su propia prueba, cada hallazgo suyo se corrige en el paquete y se repite la prueba en limpio.
 6. Cierre: ruta del zip, tamaño, SHA256, resultado de la prueba y pendientes.
 

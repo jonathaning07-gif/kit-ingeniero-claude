@@ -21,6 +21,21 @@ Skills actualizadas:
 - `cosecha-de-logros`: cruce de fechas y cargos entre fuentes.
 - `correo-al-grano`: disparadores para solicitudes académicas formales y postulaciones.
 - `el-afinador`: el recolector también lista archivos `napkin.md`.
+
+Agentes nuevos (metodo-de-trabajo, carpeta `agents/`):
+- `agente-de-entrega`: coordina en su propio contexto la cadena de cierre (diagnóstico, regenerar y comparar, anexo, revisión final, láminas), lista los vacíos de la entrega frente a la pauta y devuelve un tablero.
+- `buscador-de-vacios`: revisor independiente que contrasta skills con fuentes externas y propone cambios con URL. El modo admin del afinador ejecutivo lo usa como paso 4.
+
+Revisión independiente de las skills nuevas contra fuentes externas (APA 7, guías de reproducibilidad de AEA y The Turing Way, numpy y matplotlib, WCAG y guías de accesibilidad, documentación de robocopy, OneDrive y GitHub):
+- regenerar-y-comparar: tolerancias atol/rtol por columna, RMS para figuras, semillas y fin de la contradicción entre filas.
+- anexo-reproducible: licencias y disponibilidad de datos, datos confidenciales, requisitos de cómputo, tabla resultado → script y prueba en un entorno nuevo.
+- revision-de-entrega: compilación de LaTeX desde cero y avisos del log, reglas APA de siglas, números, tablas y figuras.
+- laminas-desde-documento: cuerpo de 24 pt en sala, contraste 4,5:1, ritmo de 130 a 150 palabras por minuto y qué hacer si no cabe o no hay guion.
+- inventario-antes-de-mover: copiar, verificar y recién entonces retirar el original; fechas con robocopy, rutas largas y archivos solo en línea.
+- diagnostico-sin-tocar y laminas-desde-documento: descripciones que las separan de contraste-de-fuentes, revision-de-entrega, comision-en-casa y desarmador-de-enunciados.
+- fases-con-puerta, traspaso-de-sesion y reescritura-con-voz: ajustes de coherencia con las skills nuevas.
+- afinador-ejecutivo: cadenas nuevas con las seis skills y paso de vacíos de conocimiento en el modo admin.
+
 - Versiones: metodo-de-trabajo 1.4.0, academico 1.3.0, procesos 1.3.0, carrera 1.2.0.
 
 ## 1.3.0 · 2026-12-08

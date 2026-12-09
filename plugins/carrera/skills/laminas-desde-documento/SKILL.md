@@ -1,6 +1,6 @@
 ---
 name: laminas-desde-documento
-description: Úsala cuando el usuario necesita una presentación a partir de un documento ya hecho, por ejemplo la defensa de una tesis o memoria, la exposición de un informe de práctica o una presentación para la gerencia, con guion o notas del orador. Arma las láminas según los lineamientos del curso o de quien recibe, con el texto y las cifras del documento sin reescribirlos, las notas ajustadas a la duración y una verificación del resultado.
+description: Úsala cuando el usuario necesita una presentación a partir de un documento ya hecho, por ejemplo la defensa de una tesis o memoria, la exposición de un informe de práctica o una presentación para la gerencia, con guion o notas del orador. Arma las láminas según los lineamientos del curso o de quien recibe, con el texto y las cifras del documento sin reescribirlos, las notas ajustadas a la duración y una verificación del resultado. No es para ensayar las preguntas de la comisión (comision-en-casa) ni para planificar una exposición desde un enunciado sin documento (desarmador-de-enunciados).
 ---
 
 # Láminas desde el documento
@@ -12,11 +12,11 @@ La presentación sale del documento entregado, no de una versión nueva de él.
 2. Versión del documento que se presenta y guion del usuario, si existe.
 
 ## Reglas
-1. **Textual donde importa:** objetivos y conclusiones se copian del documento. Si no caben, se achica la letra, no se reescriben.
+1. **Textual donde importa:** objetivos y conclusiones se copian del documento, no se reescriben. Si no caben al tamaño mínimo, se dividen en dos láminas o el texto completo va en la nota, y se pregunta.
 2. **Cifras con origen:** cada cifra de una lámina coincide con el documento o con su registro de números.
 3. **Texto visible corto:** sin "§", sin "Tabla N" ni "Fuente:" dentro del cuerpo de la lámina; la fuente va en el pie o en la nota.
-4. **Legible:** letra mínima de 18 pt; las figuras se redibujan con los mismos datos si su texto queda más chico.
-5. **Notas del orador:** se pegan tal cual desde el guion del usuario. El total calza con la duración (como referencia, unas 120 palabras por minuto) y cada nota cierra con una línea "Fuentes:".
+4. **Legible y accesible:** cuerpo de 24 pt o más en sala (18 pt solo en pies, fuentes o presentaciones por videoconferencia); las figuras se redibujan con los mismos datos si su texto queda más chico. Contraste de al menos 4,5:1 (3:1 en texto grande); nada se comunica solo con color, y se prueba en escala de grises. Cada lámina con un título distinto.
+5. **Notas del orador:** se pegan tal cual desde el guion del usuario. Si no hay guion, se redactan desde el documento, marcadas como propuesta, y se espera el visto bueno. El total de palabras ronda duración × 0,9 × ritmo (ritmo de referencia: 130 a 150 palabras por minuto, más lento si hay muchas cifras), y cada nota cierra con una línea "Fuentes:".
 6. **Anexos:** después de la lámina de cierre, renumerados y sin duplicados.
 7. **Versiones:** la versión anterior se guarda en `historial/` antes de cada ronda de cambios.
 

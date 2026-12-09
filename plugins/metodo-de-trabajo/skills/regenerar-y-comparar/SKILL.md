@@ -1,6 +1,6 @@
 ---
 name: regenerar-y-comparar
-description: Úsala cuando hay que volver a correr un pipeline, un cuaderno, un script o un generador de informes y comprobar que el resultado no cambió más de lo esperado, por ejemplo después de cambiar una librería, corregir un paso, re-descargar datos o mover el proyecto. Fija antes la lista de diferencias esperadas, toma una foto del estado previo, compara por tipo de salida con criterios escritos y se detiene ante cualquier diferencia no prevista.
+description: Úsala cuando hay que volver a correr un pipeline, un cuaderno, un script o un generador de informes y comprobar que el resultado no cambió más de lo esperado, por ejemplo "vuelve a correr todo", "regenera el informe" o "¿cambió algo?" después de cambiar una librería, corregir un paso, re-descargar datos o mover el proyecto. Fija antes la lista de diferencias esperadas, toma una foto del estado previo, compara por tipo de salida con criterios escritos y se detiene ante cualquier diferencia no prevista.
 ---
 
 # Regenerar y comparar
@@ -10,18 +10,19 @@ Regenerar sin perder el control de qué cambió.
 ## Antes de regenerar
 1. **Lista cerrada de diferencias esperadas**, escrita y aprobada por el usuario (por ejemplo, "cambia la fecha del pie y la versión de la librería").
 2. **Foto del estado previo:** copia de las salidas actuales en una carpeta aparte, con su SHA256.
-3. Si basta con regenerar una parte (un cuaderno, una tabla), regenerar solo esa.
+3. **Semilla:** verificar que los procesos aleatorios tienen la semilla fijada y anotada. Si no la tienen, declararlo y comparar con tolerancia.
+4. Si basta con regenerar una parte (un cuaderno, una tabla), regenerar solo esa.
 
 ## Criterios de comparación
 Quedan escritos en el comparador, no en la conversación:
 
 | Tipo de salida | Criterio |
 |---|---|
-| Tablas y resultados publicados | Iguales exactos |
-| Controles con tolerancia declarada | Dentro de su tolerancia |
-| Figuras | Diferencia por píxel acotada (por ejemplo, como máximo 2 niveles de color) |
+| Tablas y resultados publicados (texto o cifras ya redondeadas) | Iguales exactos |
+| Números en coma flotante | \|nuevo − previo\| ≤ atol + rtol·\|previo\|, con atol y rtol escritos por columna; atol obligatorio si el valor puede ser 0 |
+| Figuras | RMS de la diferencia de píxeles (escala 0–255) bajo un umbral declarado; guardar la imagen de diferencias |
 | Texto de sistema (fechas, rutas, advertencias) | Ruido aceptado |
-| Cualquier número de resultado | Si cambia, se detiene todo |
+| Cualquier número de resultado | Si cambia fuera de su tolerancia, se detiene todo. Sin tolerancia declarada, la tolerancia es 0 |
 
 Redondear una sola vez, desde el valor completo, nunca un valor ya redondeado.
 

@@ -8,20 +8,21 @@ description: Úsala antes de entregar un documento académico o técnico (tesis,
 La última pasada antes de subir el documento. Primero se reporta; se aplica con el visto bueno.
 
 ## Qué se revisa
-1. **Remisiones:** ninguna "??" ni referencia a una tabla, figura o sección que no existe. Compilar y revisar el log.
+1. **Remisiones y compilación:** ninguna "??" ni referencia a una tabla, figura o sección que no existe. En LaTeX, compilar desde cero (borrar .aux y .bbl) en la secuencia LaTeX → biber o bibtex → LaTeX → LaTeX, y buscar en .log y .blg: `undefined`, `Label(s) may have changed`, `Rerun` y `Overfull \hbox` (informar cada uno con su tamaño y página).
 2. **Citas y referencias:** cada cita tiene su entrada y cada entrada se cita. Cada DOI o URL abre al autor y título correctos.
-3. **Siglas:** definidas en su primera aparición y abreviadas después; ninguna sin definir.
+3. **Siglas:** definidas en su primera aparición en el texto y otra vez en el resumen, nunca en un título; dentro de un paréntesis van entre corchetes; después, solo la sigla. Si una sigla se usa menos de tres veces, no se abrevia (norma APA).
 4. **Términos definidos:** se usan siempre igual en todo el texto.
-5. **Formato según el manual del curso:** negritas (por ejemplo, en encabezados de tablas sí y dentro de párrafos no), cursivas en extranjerismos, decimales y miles según la norma pedida, guiones de rango.
-6. **Extensión:** páginas del cuerpo según la pauta (de la introducción a los anexos, en el PDF exportado).
-7. **Metadatos y nombre del archivo:** sin "borrador" ni versiones de trabajo; nombre según lo que pida la entrega.
+5. **Números, tablas y figuras:** si la norma es APA, palabras de cero a nueve y cifras desde 10, pero siempre cifras con unidades, porcentajes, estadísticos y fechas. Tablas y figuras numeradas en el orden en que se mencionan, cada una nombrada en el texto antes de aparecer, con el número en negrita, el título en cursiva y las siglas definidas en su nota.
+6. **Formato según el manual del curso:** negritas (por ejemplo, en encabezados de tablas sí y dentro de párrafos no), cursivas en extranjerismos, decimales y miles según la norma pedida, guiones de rango.
+7. **Extensión:** páginas del cuerpo según la pauta (de la introducción a los anexos, en el PDF exportado).
+8. **Metadatos y nombre del archivo:** sin "borrador" ni versiones de trabajo; nombre según lo que pida la entrega.
 
 ## Conversión a LaTeX
-Al pasar tablas, fórmulas o texto desde Word o Excel: las cifras se copian del archivo fuente sin volver a redondear, se conserva la estructura de la tabla y se compila para revisar que no cambió nada. Se informa qué se convirtió y cómo se comprobó.
+También sirve a mitad del proyecto, no solo antes de entregar. Al pasar tablas, fórmulas o texto desde Word o Excel: las cifras se copian del archivo fuente sin volver a redondear, se conserva la estructura de la tabla y se compila para revisar que no cambió nada. Se informa qué se convirtió y cómo se comprobó.
 
 ## Pasos
 1. Confirmar la versión del documento y el manual o pauta que manda.
-2. Revisar los siete puntos y escribir una tabla: ubicación (página y primeras palabras), problema, corrección propuesta.
+2. Revisar los ocho puntos y escribir una tabla: ubicación (página y primeras palabras), problema, corrección propuesta.
 3. Esperar el visto bueno. Aplicar solo lo aprobado, compilar de nuevo y confirmar que no aparecieron problemas nuevos.
 4. Cierre: lo aplicado, lo que quedó pendiente y la ruta del PDF final.
 
