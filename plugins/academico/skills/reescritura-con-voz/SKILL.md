@@ -47,11 +47,12 @@ Compilar y revisar el resultado. Reporte corto: aplicado, guardián, compilació
 Cada uso de esta skill deja al menos una fila en `APRENDIZAJES.md`, en la raíz del proyecto.
 
 1. **Al empezar:** leer `APRENDIZAJES.md` si existe y aplicar las reglas de esta skill que tenga.
-2. **Durante el trabajo:** anotar en el momento, sin esperar al cierre:
+2. **Durante el trabajo:** anotar en el momento, sin esperar al cierre, una fila por cada cosa que el usuario pida para corregir o completar el trabajo. Eso muestra lo que la skill debió hacer de entrada:
+   - `[pedido]` el usuario pidió agregar, completar, ampliar o rehacer algo del tema ("falta la tabla de costos", "agrega las fuentes", "hazlo más corto"). La regla dice qué incluir o hacer desde el principio.
    - `[corrección]` el usuario cambió o rechazó algo que hizo la skill.
    - `[fricción]` faltó un dato, hubo que repetir un paso o la skill no cubría el caso.
    - `[acierto]` el usuario aprobó sin cambios algo que la skill decidió sin tener una regla para eso.
-3. **Al cerrar:** si no se anotó nada, dejar una fila `[uso] sin correcciones` con regla `—`. Así el afinador sabe qué skills se usan y cuáles funcionan bien.
+3. **Al cerrar:** repasar la sesión y anotar los pedidos que se hayan pasado. Si no hubo ninguno, dejar una fila `[uso] sin correcciones` con regla `—`. Así el afinador sabe qué skills se usan y cuáles funcionan bien.
 
 ```
 | AAAA-MM-DD | reescritura-con-voz | proyecto o general | [tipo] lo que pasó, en palabras del usuario si las hay | regla deducida | pendiente |

@@ -42,7 +42,7 @@ Todas comparten tres principios:
 | `correo-al-grano` | Correos, WhatsApp y cartas para profesores, jefaturas y trámites, sin agregar de más. |
 
 ## Cómo aprenden
-Una skill no se modifica sola. En este kit, cada skill deja en `APRENDIZAJES.md` (en la raíz de cada proyecto) al menos una fila por uso: las correcciones del usuario, las fricciones, los aciertos o un uso sin cambios, marcada como **proyecto** o **general**, y la lee al empezar la sesión siguiente. Cada cierto tiempo, `el-afinador` junta esas bitácoras, detecta lo que se repite en varios proyectos y propone cambios concretos a cada `SKILL.md`. Solo se aplica lo que el usuario aprueba, y cada cambio sube la versión del plugin.
+Una skill no se modifica sola. En este kit, cada skill deja en `APRENDIZAJES.md` (en la raíz de cada proyecto) al menos una fila por uso: cada cosa que el usuario pidió para corregir o completar el trabajo, las correcciones, las fricciones, los aciertos o un uso sin cambios, marcada como **proyecto** o **general**, y la lee al empezar la sesión siguiente. Cada cierto tiempo, `el-afinador` junta esas bitácoras, detecta lo que se repite en varios proyectos y propone cambios concretos a cada `SKILL.md`. Solo se aplica lo que el usuario aprueba, y cada cambio sube la versión del plugin.
 
 `afinador-ejecutivo` puede hacer esa revisión como tarea programada: junta las bitácoras, revisa la salud técnica y deja las propuestas en un pull request. Nunca lo fusiona: eso lo decide el usuario.
 

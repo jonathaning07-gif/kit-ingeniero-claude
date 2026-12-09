@@ -6,7 +6,7 @@ Uso:
 
 Busca recursivamente APRENDIZAJES.md, lee las filas de tabla con el formato
 | fecha | skill | tipo | corrección | regla | estado |
-La cuarta columna puede empezar con [corrección], [fricción], [acierto] o [uso];
+La cuarta columna puede empezar con [pedido], [corrección], [fricción], [acierto] o [uso];
 sin etiqueta se trata como corrección. Genera una tabla de uso por skill y un
 resumen por skill: cuántas veces y en cuántos proyectos aparece
 cada regla, separando lo general de lo propio de cada proyecto. También lista
@@ -35,7 +35,7 @@ def clave(regla):
 
 
 ETIQUETA = re.compile(r"^\[\s*([^\]]+?)\s*\]\s*")
-CLASES = {"correccion": "corrección", "friccion": "fricción", "acierto": "acierto", "uso": "uso"}
+CLASES = {"pedido": "pedido", "correccion": "corrección", "friccion": "fricción", "acierto": "acierto", "uso": "uso"}
 
 
 def clase(texto):
@@ -91,7 +91,7 @@ def main():
                     f["proyecto"] = proyecto
                     uso[f["skill"]][f["clase"]] += 1
                     proyectos_skill[f["skill"]].add(proyecto)
-                    if f["clase"] == "uso" or (f["regla"] in ("", "—", "-") and f["clase"] != "corrección"):
+                    if f["clase"] == "uso" or (f["regla"] in ("", "—", "-") and f["clase"] not in ("corrección", "pedido")):
                         continue
                     por_skill[f["skill"]][clave(f["regla"] or f["correccion"])].append(f)
             elif p.suffix == ".md" and p.name.upper().startswith(OTROS):
@@ -100,11 +100,11 @@ def main():
     out = ["# Resumen de aprendizajes", "",
            f"Bitácoras leídas: {len(bitacoras)} · otros registros: {len(otros)}", ""]
     if uso:
-        out += ["## Uso por skill", "| Skill | Filas | Proyectos | Correcciones | Fricciones | Aciertos | Sin cambios |",
-                "|---|---|---|---|---|---|---|"]
+        out += ["## Uso por skill", "| Skill | Filas | Proyectos | Pedidos | Correcciones | Fricciones | Aciertos | Sin cambios |",
+                "|---|---|---|---|---|---|---|---|"]
         for s in sorted(uso, key=lambda s: -sum(uso[s].values())):
             u = uso[s]
-            out.append(f"| {s} | {sum(u.values())} | {len(proyectos_skill[s])} | {u['corrección']} | {u['fricción']} "
+            out.append(f"| {s} | {sum(u.values())} | {len(proyectos_skill[s])} | {u['pedido']} | {u['corrección']} | {u['fricción']} "
                        f"| {u['acierto']} | {u['uso']} |")
         out.append("")
     for skill in sorted(por_skill):
