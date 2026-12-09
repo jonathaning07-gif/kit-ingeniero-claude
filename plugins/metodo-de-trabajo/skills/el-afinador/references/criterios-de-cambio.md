@@ -5,6 +5,7 @@
 |---|---|
 | "Siempre hace X y no debe" | Sección **Errores frecuentes** |
 | "Debe hacer siempre Y" | Sección **Reglas** |
+| "Siempre le pido lo mismo para completar" (`[pedido]` repetido) | Sección **Pasos** o **Entrega**: hacerlo de entrada |
 | "Le faltó un paso" | Sección **Pasos**, en su lugar del orden |
 | "No se activó cuando pedí Z" | `description`: agregar la frase o el caso que el usuario usa |
 | "Se activó cuando no correspondía" | `description`: acotar el caso o decir cuándo no usarla |

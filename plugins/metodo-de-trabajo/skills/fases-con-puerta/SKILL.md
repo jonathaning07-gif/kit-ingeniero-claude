@@ -47,13 +47,24 @@ Al regenerar un entregable (pptx, docx, pdf): regenerar, correr el verificador, 
 > Verifiqué tu cierre de la Fase 2 por separado: SHA256 de la v02, 12.480 filas y la suma de control coinciden. Decisiones: 1. Se excluyen los registros sin fecha. 2. La jornada se toma de 8,4 horas. Fase 3 autorizada.
 
 ## Aprendizaje
-Al empezar, leer `APRENDIZAJES.md` en la raíz del proyecto, si existe, y aplicar las reglas de esta skill que tenga. Cada vez que el usuario corrija algo que hizo esta skill, agregar una fila:
+Cada uso de esta skill deja al menos una fila en `APRENDIZAJES.md`, en la raíz del proyecto.
+
+1. **Al empezar:** leer `APRENDIZAJES.md` si existe y aplicar las reglas de esta skill que tenga.
+2. **Durante el trabajo:** anotar en el momento, sin esperar al cierre, una fila por cada cosa que el usuario pida para corregir o completar el trabajo. Eso muestra lo que la skill debió hacer de entrada:
+   - `[pedido]` el usuario pidió agregar, completar, ampliar o rehacer algo del tema ("falta la tabla de costos", "agrega las fuentes", "hazlo más corto"). La regla dice qué incluir o hacer desde el principio.
+   - `[corrección]` el usuario cambió o rechazó algo que hizo la skill.
+   - `[fricción]` faltó un dato, hubo que repetir un paso o la skill no cubría el caso.
+   - `[acierto]` el usuario aprobó sin cambios algo que la skill decidió sin tener una regla para eso.
+3. **Al cerrar:** repasar la sesión y anotar los pedidos que se hayan pasado. Si no hubo ninguno, dejar una fila `[uso] sin correcciones` con regla `—`. Así el afinador sabe qué skills se usan y cuáles funcionan bien.
 
 ```
-| AAAA-MM-DD | fases-con-puerta | proyecto o general | corrección del usuario, en sus palabras | regla deducida | pendiente |
+| AAAA-MM-DD | fases-con-puerta | proyecto o general | [tipo] lo que pasó, en palabras del usuario si las hay | regla deducida | pendiente |
 ```
 
 - **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
 - **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+- Si el archivo no existe, crearlo con el encabezado `| fecha | skill | tipo | lo que pasó | regla | estado |`.
+- Si no hay carpeta de proyecto donde escribir, mostrar las filas al final para que el usuario las guarde.
+- No inventar aprendizajes: cada fila sale de algo que pasó en esta sesión.
 
 Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.
