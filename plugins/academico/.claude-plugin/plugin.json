@@ -1,7 +1,7 @@
 {
   "name": "academico",
-  "version": "1.2.0",
-  "description": "Herramientas para estudiantes universitarios: cuestionar la retroalimentación del profesor, desarmar enunciados, reescribir la tesis con voz propia, preparar la defensa y calcular la nota necesaria.",
+  "version": "1.3.0",
+  "description": "Herramientas para estudiantes universitarios: cuestionar la retroalimentación del profesor, desarmar enunciados, reescribir la tesis con voz propia, revisar la entrega final, preparar la defensa y calcular la nota necesaria.",
   "author": {
     "name": "Jonathan Lagos"
   },

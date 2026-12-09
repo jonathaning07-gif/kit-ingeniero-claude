@@ -13,5 +13,7 @@ Reglas deducidas de lo que el autor dicta o acepta. Se usan para ajustar la reda
 
 ## Reglas para mantenerlo
 - Una regla por patrón, no por frase.
-- Si una regla nueva contradice una anterior, se reemplaza y se anota cuál reemplaza.
+- El perfil tiene tres secciones: mecánicas, voz y contenido. Las reglas (dos casos o más) van separadas de las decisiones puntuales (un caso).
+- Si dos decisiones se contradicen, se dejan ambas y se avisa al autor; no se promedian ni se elige una.
+- Si el autor dicta dos verbos distintos para lo mismo, avisarle.
 - No convertir en regla una preferencia de la IA que el autor solo toleró.

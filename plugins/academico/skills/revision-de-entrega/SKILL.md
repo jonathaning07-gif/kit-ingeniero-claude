@@ -1,0 +1,54 @@
+---
+name: revision-de-entrega
+description: Úsala antes de entregar un documento académico o técnico (tesis, memoria, informe en LaTeX o Word, PDF final), cuando el usuario pide una revisión final, una pasada de formato o APA, convertir tablas o texto de Word o Excel a LaTeX, o dejarlo listo para subir. Revisa remisiones rotas, siglas, términos definidos, citas contra referencias, enlaces, formatos y extensión, y reporta sin aplicar hasta que el usuario lo apruebe.
+---
+
+# Revisión de entrega
+
+La última pasada antes de subir el documento. Primero se reporta; se aplica con el visto bueno.
+
+## Qué se revisa
+1. **Remisiones:** ninguna "??" ni referencia a una tabla, figura o sección que no existe. Compilar y revisar el log.
+2. **Citas y referencias:** cada cita tiene su entrada y cada entrada se cita. Cada DOI o URL abre al autor y título correctos.
+3. **Siglas:** definidas en su primera aparición y abreviadas después; ninguna sin definir.
+4. **Términos definidos:** se usan siempre igual en todo el texto.
+5. **Formato según el manual del curso:** negritas (por ejemplo, en encabezados de tablas sí y dentro de párrafos no), cursivas en extranjerismos, decimales y miles según la norma pedida, guiones de rango.
+6. **Extensión:** páginas del cuerpo según la pauta (de la introducción a los anexos, en el PDF exportado).
+7. **Metadatos y nombre del archivo:** sin "borrador" ni versiones de trabajo; nombre según lo que pida la entrega.
+
+## Conversión a LaTeX
+Al pasar tablas, fórmulas o texto desde Word o Excel: las cifras se copian del archivo fuente sin volver a redondear, se conserva la estructura de la tabla y se compila para revisar que no cambió nada. Se informa qué se convirtió y cómo se comprobó.
+
+## Pasos
+1. Confirmar la versión del documento y el manual o pauta que manda.
+2. Revisar los siete puntos y escribir una tabla: ubicación (página y primeras palabras), problema, corrección propuesta.
+3. Esperar el visto bueno. Aplicar solo lo aprobado, compilar de nuevo y confirmar que no aparecieron problemas nuevos.
+4. Cierre: lo aplicado, lo que quedó pendiente y la ruta del PDF final.
+
+## Errores frecuentes
+- Corregir el formato y, de paso, cambiar redacción.
+- Dar por buena una referencia sin abrir su enlace.
+- Revisar el fuente y no el PDF que se va a entregar.
+
+## Aprendizaje
+Cada uso de esta skill deja al menos una fila en `APRENDIZAJES.md`, en la raíz del proyecto.
+
+1. **Al empezar:** leer `APRENDIZAJES.md` si existe y aplicar las reglas de esta skill que tenga.
+2. **Durante el trabajo:** anotar en el momento, sin esperar al cierre, una fila por cada cosa que el usuario pida para corregir o completar el trabajo. Eso muestra lo que la skill debió hacer de entrada:
+   - `[pedido]` el usuario pidió agregar, completar, ampliar o rehacer algo del tema ("falta la tabla de costos", "agrega las fuentes", "hazlo más corto"). La regla dice qué incluir o hacer desde el principio.
+   - `[corrección]` el usuario cambió o rechazó algo que hizo la skill.
+   - `[fricción]` faltó un dato, hubo que repetir un paso o la skill no cubría el caso.
+   - `[acierto]` el usuario aprobó sin cambios algo que la skill decidió sin tener una regla para eso.
+3. **Al cerrar:** repasar la sesión y anotar los pedidos que se hayan pasado. Si no hubo ninguno, dejar una fila `[uso] sin correcciones` con regla `—`. Así el afinador sabe qué skills se usan y cuáles funcionan bien.
+
+```
+| AAAA-MM-DD | revision-de-entrega | proyecto o general | [tipo] lo que pasó, en palabras del usuario si las hay | regla deducida | pendiente |
+```
+
+- **proyecto:** vale solo para este trabajo (un color, un nombre, una convención del cliente).
+- **general:** la skill debería hacerlo siempre así. No se aplica a la skill desde aquí: la revisa `el-afinador`.
+- Si el archivo no existe, crearlo con el encabezado `| fecha | skill | tipo | lo que pasó | regla | estado |`.
+- Si no hay carpeta de proyecto donde escribir, mostrar las filas al final para que el usuario las guarde.
+- No inventar aprendizajes: cada fila sale de algo que pasó en esta sesión.
+
+Al cerrar la sesión, mostrar las filas nuevas en una línea cada una.
