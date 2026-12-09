@@ -1,6 +1,6 @@
 # Kit del ingeniero para Claude
 
-Quince skills en español para estudiantes y profesionales de ingeniería que trabajan con Claude. Salen de meses de trabajo real: una tesis, una práctica profesional en levantamiento de procesos y muchos ramos de Ingeniería Civil Industrial.
+Veintiuna skills en español para estudiantes y profesionales de ingeniería que trabajan con Claude. Salen de meses de trabajo real: una tesis, una práctica profesional en levantamiento de procesos y muchos ramos de Ingeniería Civil Industrial.
 
 Todas comparten tres principios:
 
@@ -15,6 +15,9 @@ Todas comparten tres principios:
 |---|---|
 | `fases-con-puerta` | Llevar un estudio o entregable largo por fases, con permiso entre fases, fuentes verificadas por hash y registros de decisiones, brechas y números. |
 | `contraste-de-fuentes` | Revisar material de segunda mano (otra IA, un compañero, un informe antiguo) antes de usarlo: etiquetas de origen, recálculo de cifras y contradicciones. |
+| `diagnostico-sin-tocar` | Auditar un documento, planilla o código en modo solo lectura: cada hallazgo con su ubicación exacta y un único informe. |
+| `regenerar-y-comparar` | Volver a correr un pipeline o generador con una lista cerrada de diferencias esperadas y criterios de comparación escritos. |
+| `anexo-reproducible` | Armar un paquete de código y datos que otra persona pueda ejecutar con un comando, probado en una copia limpia. |
 | `traspaso-de-sesion` | Respaldos verificados, documentos de traspaso cuando la sesión se queda sin contexto, sesiones en paralelo y modo ahorro. |
 | `prompt-maestro-code` | Diseñar en el chat un `PROMPT_CODE_*.md` para que Claude Code lo ejecute por fases, y revisar cada cierre que devuelve. |
 | `el-afinador` | Administrar las demás skills: junta lo que aprendieron en cada proyecto, detecta correcciones repetidas y propone cambios con evidencia. Incluye `recolectar_aprendizajes.py` y `revisar_skills.py`. |
@@ -26,6 +29,7 @@ Todas comparten tres principios:
 | `el-asesor-del-asesor` | Cuestionar la retroalimentación del profesor contra la pauta, decidir qué aplica y no repetir errores ya corregidos. |
 | `desarmador-de-enunciados` | Pasar de un enunciado (foto, PDF, correo) a un plan por ítems, resolverlo en el formato pedido y revisarlo contra la rúbrica. |
 | `reescritura-con-voz` | Reescribir la tesis párrafo a párrafo con cirugía mínima, un guardián de cifras y citas, y un perfil de la voz del autor. Incluye `guardian.py`. |
+| `revision-de-entrega` | Última pasada antes de entregar: remisiones, siglas, citas contra referencias, enlaces, formato, extensión y conversión a LaTeX. |
 | `comision-en-casa` | Preparar la defensa o un examen: estudio por capítulo, simulación de comisión y hoja de repaso. |
 | `cuanto-me-falta` | Calcular la nota necesaria con las ponderaciones del programa, en escala 1–7 o 0–100. Incluye `nota_necesaria.py`. |
 
@@ -34,12 +38,14 @@ Todas comparten tres principios:
 |---|---|
 | `cartografo-de-procesos` | Crear y estandarizar flujogramas draw.io de muchas páginas sin resumir ni desordenar, con modos A/B/C, estándar visual y validación. Incluye `validar_drawio.py`. |
 | `del-audio-al-drawio` | Llevar transcripciones de reuniones y entrevistas al flujo: qué ya estaba, qué aportó el entrevistado y qué propone el autor. |
+| `inventario-antes-de-mover` | Ordenar carpetas o migrar un historial: inventario con motivo, plan autorizado, movimientos verificados por hash y nada borrado. |
 
 ### Carrera (`carrera`)
 | Skill | Para qué sirve |
 |---|---|
 | `cosecha-de-logros` | Convertir lo que hiciste en una práctica o proyecto en líneas de CV y LinkedIn con respaldo, sin métricas inventadas. |
 | `correo-al-grano` | Correos, WhatsApp y cartas para profesores, jefaturas y trámites, sin agregar de más. |
+| `laminas-desde-documento` | Presentación de defensa o para la gerencia desde el documento entregado, con objetivos y cifras textuales y notas ajustadas a la duración. |
 
 ## Cómo aprenden
 Una skill no se modifica sola. En este kit, cada skill deja en `APRENDIZAJES.md` (en la raíz de cada proyecto) al menos una fila por uso: cada cosa que el usuario pidió para corregir o completar el trabajo, las correcciones, las fricciones, los aciertos o un uso sin cambios, marcada como **proyecto** o **general**, y la lee al empezar la sesión siguiente. Cada cierto tiempo, `el-afinador` junta esas bitácoras, detecta lo que se repite en varios proyectos y propone cambios concretos a cada `SKILL.md`. Solo se aplica lo que el usuario aprueba, y cada cambio sube la versión del plugin.

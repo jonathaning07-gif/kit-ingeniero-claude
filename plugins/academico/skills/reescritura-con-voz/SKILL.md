@@ -1,6 +1,6 @@
 ---
 name: reescritura-con-voz
-description: Úsala cuando el usuario reescribe o corrige un documento largo (tesis, memoria, informe en LaTeX o Word) párrafo a párrafo y dicta sus propias versiones. Aplica los cambios con cirugía mínima, protege cifras, citas y referencias con un guardián que compara contra una línea base, y mantiene un perfil de la voz del usuario a partir de lo que dicta.
+description: Úsala cuando el usuario reescribe o corrige un documento largo (tesis, memoria, informe en LaTeX o Word) párrafo a párrafo y dicta sus propias versiones ("aplica esta versión del párrafo", "te dicto las correcciones", "pasada de voz", "pásalo por mi perfil"). Aplica los cambios con cirugía mínima, protege cifras, citas y referencias con un guardián que compara contra una línea base, y mantiene un perfil de la voz del usuario a partir de lo que dicta.
 ---
 
 # Reescritura con voz
@@ -11,12 +11,16 @@ Para que el documento final suene al autor y que ninguna cifra o cita cambie sin
 1. Confirmar la ruta del capítulo y crear una **línea base**: una copia del texto vigente (por ejemplo `base/`) que no se toca más.
 2. Verificar contra las fuentes del proyecto los hechos de la unidad antes de mostrar cualquier texto.
 3. Leer el perfil de voz (`VOZ_<AUTOR>.md`). Si no existe, crearlo con la plantilla de `references/perfil-de-voz.md`.
+4. **Paso 0 de cada pasada:** listar los requisitos de la pauta o manual del curso y las correcciones que ya hizo el profesor, con archivo y página. Cada unidad se revisa contra ellos y las marcas de contenido obligatorio van antes que las de voz. Respetar dónde va cada cosa según la pauta (por ejemplo, la interpretación en Discusión y no en Resultados).
 
 ## Dinámica
-1. Mostrar una unidad a la vez (párrafo o tanda de hasta tres), tal como se ve en el documento compilado, numerada, con las observaciones separadas en **contenido** y **voz**.
-2. Cuando el usuario entregue su versión: aplicarla textual, marcada (en LaTeX con `% CAMBIO`), conservando negritas, cursivas y ecuaciones del original salvo que diga otra cosa.
-3. **Cirugía mínima:** se cambia solo lo indicado. No mejorar redacción vecina ni reordenar.
-4. Si una palabra dictada deja la frase peor o incoherente, decirlo en vez de arreglarla por cuenta propia.
+1. Mostrar una unidad a la vez (párrafo o tanda de hasta tres), siempre y sin que el usuario lo pida, tal como se ve en el documento compilado: texto limpio sin comandos, negritas y cursivas como se imprimen y la página del PDF. Debajo, una tabla numerada que cita la frase exacta, con las observaciones separadas en **contenido** y **voz**.
+2. Cuando el usuario entregue su versión: antes de aplicar, listar los formatos del original en esa unidad (negritas, cursivas, ecuaciones, separador de miles). Aplicarla textual, marcada (en LaTeX con `% CAMBIO`), conservando esos formatos salvo que diga otra cosa, y confirmar en el reporte cuáles se conservaron. Si la versión elimina una frase que tenía formato, preguntar dónde va.
+3. **Hechos nuevos:** si la versión dictada trae un hecho, fecha o cifra que no estaba, verificarlo contra la fuente antes de aplicar. Si contradice los resultados u otro capítulo, retener toda la entrega y preguntar; no aplicarla a medias.
+4. **Fuentes nuevas:** si el texto dictado nombra una fuente, proponer la cita y la entrada de referencia que le corresponden, sin aplicarlas, y decir dónde irían.
+5. **Afirmaciones que cambian:** si un cambio modifica una afirmación (alcance, término, cifra), buscar esa misma afirmación en el resto del documento y proponer los ajustes. No abrir revisiones generales del proyecto sin preguntar: lo que aparezca fuera de la unidad se anota y se consulta.
+6. **Cirugía mínima:** se cambia solo lo indicado. No mejorar redacción vecina ni reordenar.
+7. Si una palabra dictada deja la frase peor o incoherente, decirlo en vez de arreglarla por cuenta propia.
 
 ## Guardián
 Después de cada aplicación, correr `scripts/guardian.py` contra la línea base:
@@ -27,12 +31,17 @@ python scripts/guardian.py base/capitulo.tex capitulos/capitulo.tex
 
 Compara tres conjuntos: cifras, citas (apellido + año, incluidas "s.f.") y referencias cruzadas (`\ref`, `\cite`, `\label`). Toda diferencia se muestra y solo se aprueba con un motivo escrito por el usuario. Las diferencias aprobadas se anotan para no volver a reportarlas.
 
+## Pasada por el perfil
+Cuando el usuario pide pasar un texto suyo por el perfil: aplicar solo las reglas [dictada] (las [aceptada] solo señalan) y mostrar los cambios sin aplicarlos, en una tabla numerada (dónde, antes, después, regla). El usuario responde por número qué se queda, qué se revierte y qué se ajusta. Lo que revierte o ajusta entra al perfil como [dictada].
+
 ## Perfil de voz
 Cada cambio dictado deja una regla con el antes y el después. Cada regla lleva su origen:
 - **[dictada]** salió del usuario sin propuesta previa.
 - **[aceptada]** la propuso otro (la IA o un revisor) y el usuario la aprobó.
 
-Las [dictada] se usan para ajustar redacción en unidades nuevas; las [aceptada] solo para revisar, sin cambiar contenido.
+Las [dictada] se usan para ajustar redacción en unidades nuevas; las [aceptada] solo para revisar, sin cambiar contenido. Elegir entre candidatos propuestos cuenta como [dictada]. Una regla necesita al menos dos casos; lo que sale de uno solo va a "decisiones puntuales" y no se aplica a otros capítulos.
+
+Antes de confiar en el guardián, hacerlo fallar a propósito (incluidas dos averías que se compensan). Cada patrón nuevo que se le agrega lleva su avería de prueba.
 
 ## Cierre de unidad
 Compilar y revisar el resultado. Reporte corto: aplicado, guardián, compilación, verificación, pendientes. Al cerrar un capítulo, respaldo.

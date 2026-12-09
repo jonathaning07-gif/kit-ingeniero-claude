@@ -12,13 +12,14 @@ De un enunciado desordenado a un plan por ítems y una entrega que cumple la rú
 2. **Transcripción.** Si el enunciado viene en imagen o escaneo, transcribirlo y mostrarlo para que el usuario confirme que está completo y bien leído. Los números de una foto se leen dos veces.
 3. **Desarme.** Separar el enunciado en ítems numerados con la tabla de `references/tabla-desarme.md`: qué pide, datos que usa, dónde va la respuesta en la plantilla, criterio de la rúbrica que lo evalúa y parte de la materia que aplica.
 4. **Plan.** Orden de trabajo y dependencias entre ítems. Si es grupal y el usuario lo pide, reparto por integrante.
-5. **Resolución.** Ítem por ítem, en el formato entregado: respetar celdas, nombres de hojas y estructura del archivo original. Supuestos declarados aparte; un dato que no está queda como pendiente, no se inventa.
+5. **Resolución.** Ítem por ítem, en el formato entregado: respetar celdas, nombres de hojas y estructura del archivo original. Supuestos declarados aparte; un dato que no está queda como pendiente, no se inventa. Toda cifra monetaria lleva moneda, unidad y base de tasa. Un escenario nuevo se resuelve en una copia o modelo aparte, sin tocar la solución anterior.
 6. **Verificación.** Recalcular cada resultado numérico por un segundo camino y revisar unidades.
 7. **Cierre.** Chequeo de la rúbrica ítem por ítem con la ubicación de cada respuesta, más la lista de pendientes.
 
 ## Variantes
 - **Exposición:** guion por fichas o láminas, con tiempo por bloque, la idea central de cada una y la transición a la siguiente. Total de tiempo igual al permitido menos un margen de 10 %.
 - **Imagen a planilla:** reproducir la estructura de la imagen en Excel tal cual (filas, columnas, encabezados y fórmulas cuando corresponda) antes de agregar nada.
+- **Límite de páginas:** contar las páginas del cuerpo en el PDF exportado (de la introducción a los anexos) y acortar sin cambiar datos ni citas. Los datos que faltan quedan como marcas resaltadas, sin datos de prueba inventados. El cierre informa páginas del cuerpo y marcas pendientes.
 - **Mejorar una tarea ya hecha:** primero el chequeo de rúbrica sobre lo existente, después solo las mejoras que suben puntaje.
 
 ## Estilo de redacción

@@ -1,7 +1,7 @@
 {
   "name": "carrera",
-  "version": "1.1.0",
-  "description": "Desarrollo profesional: logros con respaldo para CV y LinkedIn, y correos claros para profesores, jefaturas y trámites.",
+  "version": "1.2.0",
+  "description": "Desarrollo profesional: logros con respaldo para CV y LinkedIn, correos claros para profesores, jefaturas y trámites, y presentaciones armadas desde un documento entregado.",
   "author": {
     "name": "Jonathan Lagos"
   },

@@ -1,7 +1,7 @@
 {
   "name": "procesos",
-  "version": "1.2.0",
-  "description": "Levantamiento y diagramación de procesos en draw.io: flujogramas de varias páginas con estándar visual, validación técnica y paso de transcripciones de reuniones al flujo.",
+  "version": "1.3.0",
+  "description": "Levantamiento y diagramación de procesos en draw.io: flujogramas de varias páginas con estándar visual, validación técnica, paso de transcripciones de reuniones al flujo e inventario antes de ordenar o migrar carpetas.",
   "author": {
     "name": "Jonathan Lagos"
   },

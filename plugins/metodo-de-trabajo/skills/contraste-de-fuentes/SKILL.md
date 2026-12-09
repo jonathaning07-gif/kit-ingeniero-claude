@@ -18,7 +18,9 @@ Revisión de material de segunda mano antes de usarlo. Un mensaje que solo trae 
    - [CHEQUEO] verificación propia
 3. Un solo origen por número. Si el mismo valor aparece con cifras distintas, se registra como contradicción y no se elige ninguna.
 4. Si algo de un enunciado o rúbrica es ambiguo, se pregunta. Manda la rúbrica por sobre cualquier resumen.
-5. Si el material mezcla datos de varias personas (por ejemplo, una cuenta compartida), los datos de identidad de terceros no entran al perfil del usuario.
+5. Un archivo mencionado en un chat no prueba que exista ni que sea la versión final; un título aproximado (por ejemplo, el que recuerda otra IA) no sirve para ubicar ni borrar nada. Si un dato sale solo de un título o un listado, sin abrir el contenido, se dice.
+6. **Procedencia de datos:** registrar la fecha real de descarga (no la de ejecución), la URL exacta y el nombre oficial de la base. El archivo crudo no se reemplaza; una re-descarga se compara celda a celda en una carpeta aparte.
+7. Si el material mezcla datos de varias personas (por ejemplo, una cuenta compartida), los datos de identidad de terceros no entran al perfil del usuario.
 
 ## Pasos
 1. Identificar qué es el material, de dónde viene y quién lo generó.

@@ -15,7 +15,8 @@ Chats del proyecto, sus documentos y entregables, y lo que el usuario cuente. An
 2. **No inventar métricas.** Un porcentaje o una cifra entra solo si sale de un archivo del proyecto; si no, la línea va sin cifra. Nunca reutilizar logros redactados para otra persona.
 3. Lo que fue propuesta y no se implementó se escribe como propuesta ("propuso", "diseñó"), no como resultado.
 4. Datos de la empresa o de clientes: solo lo que el usuario autorice publicar. Ante la duda, un nombre genérico ("una agencia de aduanas").
-5. Si hay material de otras personas mezclado (cuentas compartidas, trabajos grupales), separar lo que es del usuario.
+5. Cruzar fechas, cargos y nombres de títulos entre fuentes (CV, perfil, certificados). Las diferencias se listan sin elegir una, y se marcan las líneas desactualizadas o lo que falta en una fuente.
+6. Si hay material de otras personas mezclado (cuentas compartidas, trabajos grupales), separar lo que es del usuario.
 
 ## Pasos
 1. **Inventario:** tarea, herramienta o método, resultado y evidencia. Usar la tabla de `references/plantillas-cv.md`.

@@ -1,6 +1,6 @@
 ---
 name: comision-en-casa
-description: Úsala cuando el usuario quiere prepararse para una defensa de tesis o título, una exposición, un examen o un certamen a partir de su documento o de la materia del curso. Recorre el material capítulo por capítulo mientras el usuario pregunta y después simula la comisión con preguntas probables, evalúa sus respuestas y deja una hoja de repaso con la página que respalda cada respuesta.
+description: Úsala cuando el usuario quiere prepararse para una defensa de tesis o título, una exposición, un examen, un certamen, un control o una ayudantía a partir de su documento, de la materia del curso o de transcripciones de clase, o cuando pide resolver ejercicios paso a paso para estudiar. Recorre el material capítulo por capítulo mientras el usuario pregunta y después simula la comisión con preguntas probables, evalúa sus respuestas y deja una hoja de repaso con la página que respalda cada respuesta.
 ---
 
 # Comisión en casa
@@ -32,6 +32,9 @@ Si hay presentación, revisar que cada lámina coincida con el documento: una ci
 
 ## Variante certamen
 Si la materia viene en PDF y las preguntas llegarán en imágenes o en el momento, preparar primero un índice de conceptos con su página para responder rápido y citar de dónde sale cada respuesta.
+
+## Variante ejercicios paso a paso
+Para estudiar resolviendo: usar el método que enseña el curso (no otro más corto), leer dos veces los números que vienen en fotos, mostrar cada paso con su fórmula y verificar el resultado por un segundo camino. Las transcripciones de clase sirven como fuente de cómo lo resuelve el profesor.
 
 ## Reglas
 - No inventar respuestas "que suenen bien". Si el documento no lo responde, se dice y se propone cómo contestarlo con honestidad ("es una extensión futura", "está fuera del alcance").

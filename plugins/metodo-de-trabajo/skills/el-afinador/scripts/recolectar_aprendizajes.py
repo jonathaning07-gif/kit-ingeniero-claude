@@ -19,7 +19,7 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
-OTROS = ("VOZ_", "RETRO_ACUMULADA", "PUNTOS_DEBILES", "ESTANDAR")
+OTROS = ("VOZ_", "RETRO_ACUMULADA", "PUNTOS_DEBILES", "ESTANDAR", "NAPKIN")
 IGNORAR = {".git", "node_modules", "__pycache__", ".venv", "venv"}
 
 

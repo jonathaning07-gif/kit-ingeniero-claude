@@ -1,6 +1,6 @@
 ---
 name: correo-al-grano
-description: Úsala cuando el usuario pide redactar o corregir un correo, un WhatsApp o una carta para un profesor, la coordinación de su carrera, su jefatura, un cliente o un trámite, o cuando pega un texto suyo para que lo arreglen. Entrega el mensaje listo para copiar, sin agregar más de lo pedido y sin inventar fechas, montos ni compromisos.
+description: Úsala cuando el usuario pide redactar o corregir un correo, un WhatsApp o una carta para un profesor, la coordinación de su carrera, su jefatura, un cliente o un trámite (solicitud de beca, convalidación, rebaja de arancel, cambio de fecha, cursar un ramo sin prerrequisito, postulación o carta de presentación), o cuando pega un texto suyo para que lo arreglen. Entrega el mensaje listo para copiar, sin agregar más de lo pedido y sin inventar fechas, montos ni compromisos.
 ---
 
 # Correo al grano

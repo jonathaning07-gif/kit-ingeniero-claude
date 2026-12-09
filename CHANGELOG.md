@@ -1,5 +1,28 @@
 # Cambios
 
+## 1.4.0 · 2026-12-08
+Cruce de las skills con el historial de trabajo (sesiones de Claude Code de septiembre a diciembre de 2026, memoria y resúmenes de chats anteriores). Cada cambio responde a pedidos que el usuario repitió para corregir o completar el trabajo.
+
+Skills nuevas:
+- `diagnostico-sin-tocar` (metodo-de-trabajo): auditoría de solo lectura con ubicación exacta y un único informe.
+- `regenerar-y-comparar` (metodo-de-trabajo): lista cerrada de diferencias esperadas, foto previa y criterios de comparación por tipo de salida.
+- `anexo-reproducible` (metodo-de-trabajo): paquete ejecutable por otra persona, probado en una copia limpia.
+- `revision-de-entrega` (academico): revisión final antes de entregar y conversión a LaTeX sin cambiar cifras.
+- `laminas-desde-documento` (carrera): presentaciones desde el documento entregado, con notas ajustadas a la duración.
+- `inventario-antes-de-mover` (procesos): ordenar o migrar con inventario, plan autorizado y verificación, sin borrar.
+
+Skills actualizadas:
+- `fases-con-puerta`: verificación independiente antes de cada cierre (valor y significado), etiquetas SUPUESTO y LECTURA, etiquetas solo en registros y peso dicho con palabras en el informe, historial de versiones verificado por hash, regla de cálculo en cada cifra, git e instalaciones solo con permiso, modo "todo seguido", ruta del entregable en el cierre y `references/patron-informe.md`.
+- `traspaso-de-sesion`: respaldo con hora, script reutilizable y prueba desde la copia; retomar después de una sesión paralela; modo ahorro ampliado.
+- `reescritura-con-voz`: paso 0 con la pauta, unidad como en el PDF con tabla de marcas, formatos listados antes de aplicar, verificación de hechos y fuentes nuevas, propagación de afirmaciones, pasada por el perfil y prueba del guardián. En el perfil, dos decisiones que se contradicen se dejan ambas y se avisa (antes se reemplazaba la anterior).
+- `contraste-de-fuentes`: archivos y títulos citados en chats no prueban nada; procedencia de datos descargados.
+- `comision-en-casa`: variante de ejercicios paso a paso y nuevos disparadores (control, ayudantía, transcripciones de clase).
+- `desarmador-de-enunciados`: moneda y unidad en toda cifra, escenarios en copia aparte y variante de límite de páginas.
+- `cosecha-de-logros`: cruce de fechas y cargos entre fuentes.
+- `correo-al-grano`: disparadores para solicitudes académicas formales y postulaciones.
+- `el-afinador`: el recolector también lista archivos `napkin.md`.
+- Versiones: metodo-de-trabajo 1.4.0, academico 1.3.0, procesos 1.3.0, carrera 1.2.0.
+
 ## 1.3.0 · 2026-12-08
 - Las 15 skills aprenden en cada uso: la sección **Aprendizaje** ahora deja al menos una fila por sesión en `APRENDIZAJES.md`, con tipo `[pedido]` (cada cosa que el usuario pidió para corregir o completar el trabajo), `[corrección]`, `[fricción]`, `[acierto]` o `[uso] sin correcciones`, y crea el archivo si no existe. Se agregó la sección a cuanto-me-falta, correo-al-grano, cosecha-de-logros, contraste-de-fuentes, traspaso-de-sesion y el-afinador.
 - `el-afinador`: trata los pedidos repetidos como algo que la skill debe hacer de entrada; clasifica aciertos y usos sin cambios; una skill que no aparece en ninguna bitácora se revisa por su `description`.
